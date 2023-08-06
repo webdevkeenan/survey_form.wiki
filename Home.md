@@ -1,4 +1,4 @@
-Welcome to the survey_form wiki!
+# Welcome to the survey_form wiki!
 
 ## Live Preview
 
