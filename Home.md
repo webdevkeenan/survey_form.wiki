@@ -10,7 +10,7 @@ I will Create A Survey as directed by [FreeCodeCamp](https://www.freecodecamp.or
 
 ![258610037-fd558db7-e0d7-405b-84d1-c83d2020ddd6](https://github.com/webdevkeenan/survey_form/assets/42125735/d1e363ab-40a0-47bd-a46e-d26e3d63ad0e)
 
-## v1.1
+## v1.1 [Minor Improvements]
 
 + Added Navy Background To .Form__Control Divs for better contrast.
 + Added Media Query at (Max-Width: 600px) to increase the forms container size at smaller screen sizes. 
