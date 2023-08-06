@@ -8,8 +8,7 @@ https://webdevkeenan.github.io/survey_form/
 
 I will Create A Survey as directed by [FreeCodeCamp](https://www.freecodecamp.org/). I intend to keep the design as close as possible while making changes to improve their design. This is a good opportunity to practice responsive web design with forms.
 
-![Screenshot 2023-08-05 at 22-50-02 Keenan's Brand Spanking New Survey Form](https://github.com/webdevkeenan/survey_form/assets/42125735/cc457007-8aad-4cd9-a13b-08db928925d1)
-
+![258610037-fd558db7-e0d7-405b-84d1-c83d2020ddd6](https://github.com/webdevkeenan/survey_form/assets/42125735/d1e363ab-40a0-47bd-a46e-d26e3d63ad0e)
 
 ## v1.1
 
