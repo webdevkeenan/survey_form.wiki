@@ -1,0 +1,26 @@
+Welcome to the survey_form wiki!
+
+## Live Preview
+
+https://webdevkeenan.github.io/survey_form/
+
+## v1.0 [Survey Project]
+
+I will Create A Survey as directed by [FreeCodeCamp](https://www.freecodecamp.org/). I intend to keep the design as close as possible while making changes to improve their design. This is a good opportunity to practice responsive web design with forms.
+
+![Screenshot 2023-08-05 at 17-52-37 Keenan's Brand Spanking New Survey Form](https://github.com/webdevkeenan/survey_form/assets/42125735/cb227a83-f3f9-4dba-9b04-3821e5532650)
+
+## v1.1
+
++ Added Navy Background To .Form__Control Sections for better contrast.
++ Added Media Query at (Max-Width: 600px) to increase the forms container size at smaller screen sizes. 
+
+![Screenshot 2023-08-05 at 21-41-20 Keenan's Brand Spanking New Survey Form](https://github.com/webdevkeenan/survey_form/assets/42125735/c44220a9-f3b8-469c-8f41-3d529de2c71b)
+
+# Image Credits
+
++ [Flaticon.com](https://www.flaticon.com/free-icons/joystick)
++ [Enrique Guzmán Egas](https://unsplash.com/photos/gSstgCAgd3U)
+
+
+
