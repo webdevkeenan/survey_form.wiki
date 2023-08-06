@@ -14,6 +14,7 @@ I will Create A Survey as directed by [FreeCodeCamp](https://www.freecodecamp.or
 
 + Added Navy Background To .Form__Control Divs for better contrast.
 + Added Media Query at (Max-Width: 600px) to increase the forms container size at smaller screen sizes. 
++ Added 0.7s Transition (Color: White) to Submit Button on hover to draw user attention to it.
 
 ![Screenshot 2023-08-05 at 21-41-20 Keenan's Brand Spanking New Survey Form](https://github.com/webdevkeenan/survey_form/assets/42125735/c44220a9-f3b8-469c-8f41-3d529de2c71b)
 
