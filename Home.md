@@ -18,6 +18,9 @@ I will Create A Survey as directed by [FreeCodeCamp](https://www.freecodecamp.or
 
 ![Screenshot 2023-08-05 at 22-50-02 Keenan's Brand Spanking New Survey Form](https://github.com/webdevkeenan/survey_form/assets/42125735/cc457007-8aad-4cd9-a13b-08db928925d1)
 
+## v1.2 [Email]
+
+How about We take this Survey Form to the next level and actually make it work? All messages will be forwarded to my email.
 
 # Image Credits
 
