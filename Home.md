@@ -20,7 +20,8 @@ I will Create A Survey as directed by [FreeCodeCamp](https://www.freecodecamp.or
 
 ## v1.2 [Email]
 
-How about We take this Survey Form to the next level and actually make it work? All messages will be forwarded to my email.
+How about we take this Survey Form to the next level and actually make it work? (The assignment did not require this to pass)
+All submissions will be forwarded to my email. webdevkeenan@gmail.com
 
 ### [Update August 9th, 2023] 
 
