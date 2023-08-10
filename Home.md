@@ -30,6 +30,12 @@ Form Works. Please Try it out!
 
 ![Screenshot from 2023-08-09 15-49-22](https://github.com/webdevkeenan/survey_form/assets/42125735/ad1a2d60-763e-4fc1-969f-e3054f49826f)
 
+### v1.3 
+
+Added a redirect to a thank you page that gives the user the option to return to the survey after completion. I tested out CSS Grid.
+
+![Screenshot 2023-08-09 at 21-17-08 Thank You!](https://github.com/webdevkeenan/survey_form/assets/42125735/64eb081a-326e-4d0c-b2d9-f416785f1a3b)
+
 
 # Image Credits
 
