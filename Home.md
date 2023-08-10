@@ -32,7 +32,7 @@ Form Works. Please Try it out!
 
 ### v1.3 
 
-Added a redirect to a thank you page that gives the user the option to return to the survey after completion. I tested out CSS Grid.
+Added a redirect to a thank you page that gives the user the option to return to the survey after completion. I tested out CSS Grid. I am going to practice better folder structure in the future and research best practice. Also I need to design subpages that follow the same theme as the index.
 
 ![Screenshot 2023-08-09 at 21-17-08 Thank You!](https://github.com/webdevkeenan/survey_form/assets/42125735/64eb081a-326e-4d0c-b2d9-f416785f1a3b)
 
